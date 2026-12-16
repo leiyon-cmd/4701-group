@@ -1,72 +1,86 @@
-# Business Analytics Job Market in China: Skills, Salary Levels, and AI-related Requirements in 2026
+# MGS 4701 · Team 4701 · Final submission (A3)
 
-MGS4701 Business Analytics Group Project — Assignment 1 pilot.
+**What Chinese business-analytics advertisements actually pay for: role family, experience and the AI question in 150 postings, September–November 2026.**
 
-## Project description
+This repository holds the data, code, figures and validation record behind the final report and the defence deck. Every number quoted in the report is produced by a script here; nothing is typed in by hand.
 
-Research question: What skills, salary levels, and AI-related requirements are present in Business Analytics job postings in China in 2026?
+## The question and the answer
 
-This pilot organizes 100 BA-related public job posting excerpts to support descriptive work on advertised skills, salary ranges and AI-related requirements. The audience is WKU Business Analytics students choosing skills to study and roles to explore.
+*Which role families and experience bands in the Chinese business-analytics market pay above the market median for a bachelor's holder with one to three years' experience — and what does the evidence say about AI requirements?*
 
-## Data source and collection period
+Median advertised monthly pay across 148 postings with a stated range is **24.0K** (IQR 16.5–31.8K). Pay is ordered by experience first and role family second:
 
-Source: BOSS直聘. Collection method: Manual structured collection, with AI-assisted extraction and coding from public indexed posting cards. Collection date: 2026-09-28. The 100 records come from 28 public listing pages and 90 displayed company names. Detailed sources and selected IDs are recorded in data/source_manifest.csv.
+- **Experience.** Moving from 1–3 years to 2–5 years is associated with about **+25%**; to 5+ years, about **+88%**. Postings that state no experience limit pay **+103%** relative to the entry band — they are senior roles in disguise, not an entry route.
+- **Role family.** After controls, **Business / Management Analyst** carries the largest premium (**+29%**, 95% CI +10 to +49) and **BI / Reporting Analyst** the largest discount (**−18%**, CI −27 to −9). Data Analyst and Operations sit between them and are not distinguishable from the reference.
+- **AI.** Ten of 100 codable postings mention AI. Their median pay is 33.8K against 22.5K, a **+40%** gap (CI +11 to +77, p = 0.007) — but with ten positives the design can only resolve effects above **44%**, so a 20% premium would be invisible here. The gap is a signal, not an estimate to act on.
+- **Skills.** No skill is named in more than 5 of 100 postings. The descriptions average about thirty characters, so absence of a tool means "not printed", not "not required". The report therefore quotes no skills share as a market rate.
 
-The collection date is the inspection date, not a verified posting date. Indexed content can be older and pages can change. This file does not establish that every vacancy was first published in 2026 or is still open.
+The decision rule in the report maximises fitted entry pay subject to at least five postings per chosen cell: **Business / Management Analyst** is the recommendation (19.3K fitted), against 10.8K for the worst supported cell (BI / Reporting Analyst in Guangzhou), a gap of 82%.
 
-## Evidence and interpretation
+## What is in the repository
 
-Job_Description is a paraphrase of the visible JD excerpt, not the full JD. The URL identifies a public listing page and may recur for different jobs. AI_Required=1 means an AI-related task, tool, method or requirement appeared in the excerpt; it includes AI-related duties and does not establish mandatory proficiency. AI_Required=0 means none was visible in that excerpt. It is not verified absence from the complete JD. The human team review remains pending.
+```
+data/            raw, cleaned and audit datasets, codebook, collection log
+scripts/         every step, in run order
+notebooks/       same steps as executed notebooks, outputs retained
+figures/         nine report figures (figures/deck/ holds slide variants)
+outputs/         analysis_outputs.json, validation_outputs.json, cleaning_report.json
+docs/            data documentation, AI-use log, contribution statement
+```
 
-The purposive sample meets coverage targets of 40 data analyst, 20 business analyst, 20 BI and 20 operating-performance roles. It is not a probability sample. Role shares and the ten AI-positive excerpts must not be presented as nationwide market estimates or evidence of a causal salary premium.
+Key files:
 
-## Files
+| File | What it is |
+|---|---|
+| `data/raw_job_postings.csv` | 150 records as collected, original text fields |
+| `data/cleaned_job_postings_a3.csv` | analysis file, experience field repaired (see §Known issues) |
+| `data/cleaned_job_postings.csv` | A2 cleaned file, carried forward unchanged for comparison |
+| `data/gold_sample_150.csv` | hand-coded gold set with the nine skill flags and family labels |
+| `data/audit_sample_40.csv` | the 40-record blind re-code used for the reliability check |
+| `data/codebook.csv` | decision rules for every coded variable |
+| `data/collection_log.csv` | two collection waves, dates, platforms, page counts |
+| `outputs/analysis_outputs.json` | every estimate, interval, test and decision cell in the report |
 
-| File | Contents |
-| --- | --- |
-| gbus_data.xlsx | Required four-sheet workbook and 100 records |
-| 4701group.docx | Title page and project brief |
-| data/BA_job_postings.csv | UTF-8 copy of the 15-field main table |
-| data/coding_sheet.csv | Record-level role family, industry basis, AI coding basis and review status |
-| data/pilot_extraction.json | Structured extraction snapshot used to assemble the main table |
-| data/source_manifest.csv | 28 source pages and their selected record IDs |
-| docs/CODING_RULES.md | AI, cleaning, role and industry rules |
-| docs/COLLECTION_PROTOCOL.md | Search frame, first attempt, procedure and registered fallback |
-| docs/AI_USE_LOG.md | AI assistance and human review responsibilities |
-| scripts/validate_pilot.py | Re-runnable data-quality checks; Python standard library only |
-| validation.ipynb | Executed notebook running the checks on the saved pilot |
-| validation_summary.json | Results of the validation run |
+## Data provenance in one paragraph
 
-## Variables explanation
+Two waves. Records JOB001–JOB100 are public BOSS Zhipin listing excerpts collected on 28 September 2026; each carries a 30-character card summary, which is the only text we hold. Records JOB101–JOB150 are Liepin fallback listings collected on 4 November 2026, imported because BOSS detail pages served a security page during that session; these have salary, city, experience and education but **no description at all**. Pay is available for 148 of 150 (two are "negotiable"), descriptions for 100 of 150. All description-derived variables are therefore computed on the BOSS subsample and never on the full 150. Full schema and cleaning rules: [`docs/data_documentation.md`](docs/data_documentation.md).
 
-| Variable | Type | Definition |
-| --- | --- | --- |
-| Job_ID | Text | Sequential record identifier, 001–100. Import as text to preserve leading zeros. |
-| Job_Title | Text | Original displayed title; families are assigned separately in Coding_Rules. |
-| Company | Text | Displayed recruiting company or brand name; not the platform name or necessarily the legal entity. |
-| Industry | Category | Eight standardized sectors. Original labels and judgment-based mappings are retained in the coding sheet. |
-| City | Category | Displayed work location: 北京、上海、杭州、深圳、广州. Ignore district names. |
-| Salary | Text | Advertised monthly RMB range in K (1 K = RMB 1,000); preserve any stated number of salary payments. |
-| Experience | Category | Experience requirement as displayed, including 经验不限. |
-| Education | Category | Education requirement as displayed. |
-| Skills | Text list | Semicolon-separated tools and competencies explicitly supported by the observed excerpt; not an exhaustive skill inventory. |
-| Job_Description | Text | Short Chinese paraphrase of the publicly visible JD excerpt, prefixed 公开JD摘要. Not the complete JD. |
-| AI_Required | Integer 0/1 | 1 = an AI-related task, tool, method or requirement is observed in the JD excerpt; 0 = none observed in that excerpt. |
-| AI_Terms | Text list | Observed AI keywords separated by semicolons; use 未见（公开摘要） when AI_Required=0. |
-| Source | Text | BOSS直聘 for every record. |
-| Collection_Date | Date | 2026-09-28, the date of collection/inspection; not the original publication date. |
-| URL | Text | Public BOSS listing page consulted. Not a unique job-detail permalink; pages may list several sampled jobs. |
+## Reproduce
 
-## How to reproduce
+From the repository root, Python 3.11+ with the packages in `requirements.txt`:
 
-1. Download or clone this repository and preserve its folder structure. Open gbus_data.xlsx; read README and Coding_Rules before interpreting the records. Import Job_ID as text if using CSV.
-2. To reproduce the saved-pilot validation, run `python scripts/validate_pilot.py` from the repository root. Python 3.10 or later is sufficient; the script uses only the standard library. Alternatively, open validation.ipynb in Jupyter and run all cells. Jupyter is optional and is not a collection tool.
-3. To repeat collection, follow docs/COLLECTION_PROTOCOL.md, starting with the recorded source pages and role/city keywords. Locate individual cards by company, title and city; do not infer facts from page titles. Use only accessible public information. Record a new collection date and any source changes.
-4. Transcribe the visible fields, preserve salary notation, record industry evidence, paraphrase the excerpt and apply the coding rules. Log uncertain or missing evidence instead of filling it with assumptions. Apply the deduplication key and role targets, then assign IDs and re-run validation.
-5. The stored JSON and CSV reproduce the selected dataset and its codes. Recollection cannot guarantee an identical sample because the public listing pages are dynamic and complete raw JDs were not archived.
+```bash
+python scripts/build_dataset.py        # xlsx -> raw / cleaned / gold CSVs
+python scripts/clean_v2.py             # repair the experience field -> *_a3.csv
+python scripts/audit_coding.py         # draw the 40-record audit sample
+python scripts/validate.py             # agreement, Cohen's kappa, PABAK
+python scripts/analysis.py             # models, decomposition, power, decision
+python scripts/figures.py              # nine figures
+```
 
-## Team and submission status
+Notebooks `01`–`05` run the same sequence with outputs retained; open them from `notebooks/` so relative paths resolve. `DECK=1 python scripts/figures.py` writes the slide variants (no in-figure titles, transparent background) to `figures/deck/`.
 
-LeiYongfeng: collection. WangYifei: cleaning and coding. Wangzhipeng: analysis and writing.
+The report and deck are built by `../build/make_report.py` and `../build/make_slides.py`, which read `outputs/analysis_outputs.json` directly. They are kept outside the repository because they depend on local Word/PowerPoint automation.
 
-The local package includes the pilot, coding sheet, written protocol, README, AI log and brief. The title page still requires the team's actual GitHub repository URL. Upload all package contents to that repository before submission; creating this package does not satisfy the repository-upload requirement by itself. Independent source and coding review is still pending.
+## Validation
+
+A 40-record sample was re-coded against the codebook without looking at the machine labels: 400 binary cells, **98.8% raw agreement, Cohen's κ = 0.86, PABAK = 0.975**, five disagreements. The high κ is flattered by the low prevalence of positives (4.25% of cells); per-variable κ is unstable where a variable has one or two positives in the sample, which is why the report shows agreement and κ side by side rather than quoting κ alone. The check establishes that the coding rules are applied consistently — it is not inter-coder reliability between two independent humans.
+
+## Known issues
+
+- **Experience field.** The A2 workbook collapsed "经验不限" into a single bucket and overflowed short bands; `clean_v2.py` re-parses the original strings into four bands (1–3, 2–5, 5+, Open). Both files are kept so the change is auditable. Bands with fewer than five postings were merged before estimation ("<1 year", "10+ years").
+- **No descriptions for the fallback wave.** This is the binding constraint on every text-based claim, and the reason the report's question narrowed between A2 and A3.
+- **Advertised pay, not paid pay.** Ranges are employer statements; midpoints are used throughout.
+- **Two waves, two platforms.** The pay model controls for platform; the decomposition is run on the BOSS subsample only.
+
+## Ethics and terms of use
+
+Only publicly visible listing fields were recorded. No login-walled pages were scraped, no recruiter or candidate data was collected, and company names are kept only as they appeared on the public card. The dataset is for coursework and is not redistributed beyond the course.
+
+## AI use and contributions
+
+Generative AI was used for code scaffolding, figure styling, document build scripts and language editing; all estimates were regenerated from the scripts above and checked against the report. Details: [`docs/ai_use_log.md`](docs/ai_use_log.md). Division of work: [`docs/contribution_statement.md`](docs/contribution_statement.md).
+
+## Release
+
+Tag `final` on `main`. Report: `4701_A3_Final_Report.docx` (also `.doc` and PDF). Deck: `4701_A3_Defence_Slides.pptx`, 19 slides, transitions on every slide, speaker notes on every slide.

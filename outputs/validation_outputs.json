@@ -1,0 +1,253 @@
+{
+  "audit": {
+    "n_records": 40,
+    "pooled": {
+      "n_cells": 400,
+      "agreement": 0.9875,
+      "kappa": 0.8584,
+      "pabak": 0.975,
+      "prevalence": 0.0425,
+      "disagreements": 5
+    },
+    "per_variable": [
+      {
+        "variable": "Python",
+        "n": 40,
+        "auto_1": 3,
+        "coder_1": 3,
+        "agreement": 1.0,
+        "kappa": 1.0,
+        "pabak": 1.0,
+        "positive_agreement": 1.0,
+        "disagreements": 0
+      },
+      {
+        "variable": "SQL",
+        "n": 40,
+        "auto_1": 3,
+        "coder_1": 3,
+        "agreement": 1.0,
+        "kappa": 1.0,
+        "pabak": 1.0,
+        "positive_agreement": 1.0,
+        "disagreements": 0
+      },
+      {
+        "variable": "Excel",
+        "n": 40,
+        "auto_1": 0,
+        "coder_1": 0,
+        "agreement": 1.0,
+        "kappa": null,
+        "pabak": 1.0,
+        "positive_agreement": null,
+        "disagreements": 0
+      },
+      {
+        "variable": "PowerBI",
+        "n": 40,
+        "auto_1": 0,
+        "coder_1": 0,
+        "agreement": 1.0,
+        "kappa": null,
+        "pabak": 1.0,
+        "positive_agreement": null,
+        "disagreements": 0
+      },
+      {
+        "variable": "Tableau",
+        "n": 40,
+        "auto_1": 0,
+        "coder_1": 0,
+        "agreement": 1.0,
+        "kappa": null,
+        "pabak": 1.0,
+        "positive_agreement": null,
+        "disagreements": 0
+      },
+      {
+        "variable": "Statistics",
+        "n": 40,
+        "auto_1": 4,
+        "coder_1": 4,
+        "agreement": 1.0,
+        "kappa": 1.0,
+        "pabak": 1.0,
+        "positive_agreement": 1.0,
+        "disagreements": 0
+      },
+      {
+        "variable": "MachineLearning",
+        "n": 40,
+        "auto_1": 1,
+        "coder_1": 4,
+        "agreement": 0.925,
+        "kappa": 0.375,
+        "pabak": 0.85,
+        "positive_agreement": 0.25,
+        "disagreements": 3
+      },
+      {
+        "variable": "Communication",
+        "n": 40,
+        "auto_1": 1,
+        "coder_1": 0,
+        "agreement": 0.975,
+        "kappa": 0.0,
+        "pabak": 0.95,
+        "positive_agreement": 0.0,
+        "disagreements": 1
+      },
+      {
+        "variable": "GenerativeAI_LLM",
+        "n": 40,
+        "auto_1": 1,
+        "coder_1": 1,
+        "agreement": 1.0,
+        "kappa": 1.0,
+        "pabak": 1.0,
+        "positive_agreement": 1.0,
+        "disagreements": 0
+      },
+      {
+        "variable": "AI_Related_Requirement",
+        "n": 40,
+        "auto_1": 4,
+        "coder_1": 5,
+        "agreement": 0.975,
+        "kappa": 0.875,
+        "pabak": 0.95,
+        "positive_agreement": 0.8,
+        "disagreements": 1
+      }
+    ],
+    "job_family": {
+      "n": 40,
+      "agreement": 1.0,
+      "kappa": 1.0,
+      "confusion": {
+        "Data Analyst": {
+          "Data Analyst": 19
+        },
+        "Business / Management Analyst": {
+          "Business / Management Analyst": 8
+        },
+        "BI / Reporting Analyst": {
+          "BI / Reporting Analyst": 8
+        },
+        "Operations / Supply Chain Analyst": {
+          "Operations / Supply Chain Analyst": 5
+        }
+      }
+    }
+  },
+  "gold_vs_auto": [
+    {
+      "variable": "Python",
+      "n": 100,
+      "agreement": 1.0,
+      "kappa": 1.0,
+      "positives": 4
+    },
+    {
+      "variable": "SQL",
+      "n": 100,
+      "agreement": 1.0,
+      "kappa": 1.0,
+      "positives": 5
+    },
+    {
+      "variable": "Excel",
+      "n": 100,
+      "agreement": 1.0,
+      "kappa": 1.0,
+      "positives": 1
+    },
+    {
+      "variable": "PowerBI",
+      "n": 100,
+      "agreement": 1.0,
+      "kappa": 1.0,
+      "positives": 2
+    },
+    {
+      "variable": "Tableau",
+      "n": 100,
+      "agreement": 1.0,
+      "kappa": NaN,
+      "positives": 0
+    },
+    {
+      "variable": "Statistics",
+      "n": 100,
+      "agreement": 1.0,
+      "kappa": 1.0,
+      "positives": 5
+    },
+    {
+      "variable": "MachineLearning",
+      "n": 100,
+      "agreement": 1.0,
+      "kappa": 1.0,
+      "positives": 1
+    },
+    {
+      "variable": "Communication",
+      "n": 100,
+      "agreement": 1.0,
+      "kappa": 1.0,
+      "positives": 5
+    },
+    {
+      "variable": "GenerativeAI_LLM",
+      "n": 100,
+      "agreement": 1.0,
+      "kappa": 1.0,
+      "positives": 2
+    },
+    {
+      "variable": "AI_Related_Requirement",
+      "n": 100,
+      "agreement": 1.0,
+      "kappa": 1.0,
+      "positives": 10
+    }
+  ],
+  "disagreements": [
+    {
+      "Job_ID": "JOB014",
+      "variable": "MachineLearning",
+      "auto": 0,
+      "coder": 1,
+      "note": "情感分析/意图识别 -> ML; coder marks ML, auto does not"
+    },
+    {
+      "Job_ID": "JOB025",
+      "variable": "Communication",
+      "auto": 1,
+      "coder": 0,
+      "note": "解释结果 is not communication evidence"
+    },
+    {
+      "Job_ID": "JOB045",
+      "variable": "MachineLearning",
+      "auto": 0,
+      "coder": 1,
+      "note": "数据挖掘 -> ML + AI; auto codes neither"
+    },
+    {
+      "Job_ID": "JOB045",
+      "variable": "AI_Related_Requirement",
+      "auto": 0,
+      "coder": 1,
+      "note": "数据挖掘 -> ML + AI; auto codes neither"
+    },
+    {
+      "Job_ID": "JOB051",
+      "variable": "MachineLearning",
+      "auto": 0,
+      "coder": 1,
+      "note": "大模型 -> GenAI + ML + AI"
+    }
+  ]
+}

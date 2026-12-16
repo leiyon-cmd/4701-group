@@ -1,0 +1,952 @@
+{
+  "n_records": 150,
+  "provenance": {
+    "n": 150,
+    "n_with_pay": 148,
+    "n_with_description": 100,
+    "n_codable": 100,
+    "by_platform": {
+      "BOSS直聘": {
+        "n": 100,
+        "with_desc": 100
+      },
+      "Liepin": {
+        "n": 50,
+        "with_desc": 0
+      }
+    },
+    "missing_salary_ids": [
+      "JOB129",
+      "JOB135"
+    ]
+  },
+  "descriptives": {
+    "family": {
+      "Data Analyst": {
+        "n": 61,
+        "n_salary": 59,
+        "median": 22.5,
+        "q1": 16.2,
+        "q3": 30.0
+      },
+      "Business / Management Analyst": {
+        "n": 30,
+        "n_salary": 30,
+        "median": 28.8,
+        "q1": 21.8,
+        "q3": 36.2
+      },
+      "BI / Reporting Analyst": {
+        "n": 26,
+        "n_salary": 26,
+        "median": 16.2,
+        "q1": 13.5,
+        "q3": 27.5
+      },
+      "Operations / Supply Chain Analyst": {
+        "n": 33,
+        "n_salary": 33,
+        "median": 25.0,
+        "q1": 19.5,
+        "q3": 30.0
+      }
+    },
+    "city": {
+      "北京": {
+        "n": 39,
+        "n_salary": 39,
+        "median": 25.0,
+        "q1": 20.2,
+        "q3": 32.5
+      },
+      "上海": {
+        "n": 35,
+        "n_salary": 34,
+        "median": 24.5,
+        "q1": 16.8,
+        "q3": 32.5
+      },
+      "深圳": {
+        "n": 31,
+        "n_salary": 30,
+        "median": 25.0,
+        "q1": 18.0,
+        "q3": 30.0
+      },
+      "广州": {
+        "n": 23,
+        "n_salary": 23,
+        "median": 18.5,
+        "q1": 12.5,
+        "q3": 23.2
+      },
+      "杭州": {
+        "n": 22,
+        "n_salary": 22,
+        "median": 25.0,
+        "q1": 14.2,
+        "q3": 34.4
+      }
+    },
+    "experience": {
+      "1-3 years": {
+        "n": 26,
+        "n_salary": 26,
+        "median": 16.0,
+        "q1": 10.8,
+        "q3": 22.5
+      },
+      "2-5 years": {
+        "n": 64,
+        "n_salary": 63,
+        "median": 20.0,
+        "q1": 15.8,
+        "q3": 27.5
+      },
+      "5+ years": {
+        "n": 51,
+        "n_salary": 50,
+        "median": 30.0,
+        "q1": 25.0,
+        "q3": 39.4
+      },
+      "Open (no limit)": {
+        "n": 9,
+        "n_salary": 9,
+        "median": 32.5,
+        "q1": 20.0,
+        "q3": 37.5
+      }
+    },
+    "platform": {
+      "BOSS直聘": {
+        "n": 100,
+        "n_salary": 100,
+        "median": 24.5,
+        "q1": 15.8,
+        "q3": 32.5
+      },
+      "Liepin": {
+        "n": 50,
+        "n_salary": 48,
+        "median": 23.2,
+        "q1": 17.9,
+        "q3": 30.0
+      }
+    },
+    "overall": {
+      "n": 148,
+      "median": 24.0,
+      "q1": 16.5,
+      "q3": 31.8,
+      "mean": 25.0,
+      "sd": 11.35,
+      "min": 5.0,
+      "max": 75.0
+    }
+  },
+  "skills": [
+    {
+      "skill": "Python",
+      "k": 4,
+      "pct": 4.0,
+      "ci": [
+        1.6,
+        9.8
+      ]
+    },
+    {
+      "skill": "SQL",
+      "k": 5,
+      "pct": 5.0,
+      "ci": [
+        2.2,
+        11.2
+      ]
+    },
+    {
+      "skill": "Excel",
+      "k": 1,
+      "pct": 1.0,
+      "ci": [
+        0.2,
+        5.4
+      ]
+    },
+    {
+      "skill": "Power BI",
+      "k": 2,
+      "pct": 2.0,
+      "ci": [
+        0.6,
+        7.0
+      ]
+    },
+    {
+      "skill": "Tableau",
+      "k": 0,
+      "pct": 0.0,
+      "ci": [
+        0.0,
+        3.7
+      ]
+    },
+    {
+      "skill": "Statistics",
+      "k": 5,
+      "pct": 5.0,
+      "ci": [
+        2.2,
+        11.2
+      ]
+    },
+    {
+      "skill": "Machine learning",
+      "k": 1,
+      "pct": 1.0,
+      "ci": [
+        0.2,
+        5.4
+      ]
+    },
+    {
+      "skill": "Communication",
+      "k": 5,
+      "pct": 5.0,
+      "ci": [
+        2.2,
+        11.2
+      ]
+    },
+    {
+      "skill": "Generative AI / LLM",
+      "k": 2,
+      "pct": 2.0,
+      "ci": [
+        0.6,
+        7.0
+      ]
+    }
+  ],
+  "ai": {
+    "n_positive": 10,
+    "share_pct": 10.0,
+    "typology": {
+      "Use (tool the analyst wields)": {
+        "n": 2,
+        "ids": [
+          "JOB004",
+          "JOB099"
+        ]
+      },
+      "Analyse (AI product is the subject)": {
+        "n": 5,
+        "ids": [
+          "JOB006",
+          "JOB060",
+          "JOB062",
+          "JOB003",
+          "JOB030"
+        ]
+      },
+      "Build (model or pipeline work)": {
+        "n": 3,
+        "ids": [
+          "JOB001",
+          "JOB014",
+          "JOB051"
+        ]
+      }
+    },
+    "gap_pct": 40.4,
+    "gap_p": 0.007,
+    "gap_ci": [
+      11.3,
+      77.2
+    ],
+    "median_pos_k": 33.8,
+    "median_neg_k": 22.5,
+    "mdes_pct": 43.7
+  },
+  "models": [
+    {
+      "label": "M1 all postings with pay, platform controlled",
+      "n": 148,
+      "r2": 0.355,
+      "adj_r2": 0.303,
+      "terms": [
+        {
+          "term": "const",
+          "coef": 2.776,
+          "level_k": 16.1,
+          "pct": null,
+          "pct_lo": null,
+          "pct_hi": null,
+          "p": 0.0
+        },
+        {
+          "term": "exp: 2-5 years",
+          "coef": 0.265,
+          "level_k": null,
+          "pct": 30.3,
+          "pct_lo": 4.1,
+          "pct_hi": 63.0,
+          "p": 0.021
+        },
+        {
+          "term": "exp: 5+ years",
+          "coef": 0.633,
+          "level_k": null,
+          "pct": 88.2,
+          "pct_lo": 50.2,
+          "pct_hi": 136.0,
+          "p": 0.0
+        },
+        {
+          "term": "exp: Open (no limit)",
+          "coef": 0.568,
+          "level_k": null,
+          "pct": 76.6,
+          "pct_lo": 26.4,
+          "pct_hi": 146.5,
+          "p": 0.001
+        },
+        {
+          "term": "fam: Business / Management Analyst",
+          "coef": 0.177,
+          "level_k": null,
+          "pct": 19.4,
+          "pct_lo": -1.1,
+          "pct_hi": 44.1,
+          "p": 0.064
+        },
+        {
+          "term": "fam: BI / Reporting Analyst",
+          "coef": -0.158,
+          "level_k": null,
+          "pct": -14.6,
+          "pct_lo": -28.9,
+          "pct_hi": 2.5,
+          "p": 0.09
+        },
+        {
+          "term": "fam: Operations / Supply Chain Analyst",
+          "coef": 0.066,
+          "level_k": null,
+          "pct": 6.8,
+          "pct_lo": -9.9,
+          "pct_hi": 26.7,
+          "p": 0.445
+        },
+        {
+          "term": "city: 上海",
+          "coef": -0.018,
+          "level_k": null,
+          "pct": -1.8,
+          "pct_lo": -19.0,
+          "pct_hi": 19.1,
+          "p": 0.856
+        },
+        {
+          "term": "city: 深圳",
+          "coef": 0.015,
+          "level_k": null,
+          "pct": 1.5,
+          "pct_lo": -16.3,
+          "pct_hi": 23.0,
+          "p": 0.879
+        },
+        {
+          "term": "city: 广州",
+          "coef": -0.24,
+          "level_k": null,
+          "pct": -21.3,
+          "pct_lo": -37.1,
+          "pct_hi": -1.5,
+          "p": 0.036
+        },
+        {
+          "term": "city: 杭州",
+          "coef": 0.027,
+          "level_k": null,
+          "pct": 2.7,
+          "pct_lo": -17.5,
+          "pct_hi": 28.0,
+          "p": 0.809
+        },
+        {
+          "term": "platform: Liepin (vs BOSS)",
+          "coef": -0.035,
+          "level_k": null,
+          "pct": -3.4,
+          "pct_lo": -15.7,
+          "pct_hi": 10.5,
+          "p": 0.609
+        }
+      ],
+      "sd_resid": 0.382
+    },
+    {
+      "label": "M2 BOSS subsample (single source)",
+      "n": 100,
+      "r2": 0.418,
+      "adj_r2": 0.352,
+      "terms": [
+        {
+          "term": "const",
+          "coef": 2.702,
+          "level_k": 14.9,
+          "pct": null,
+          "pct_lo": null,
+          "pct_hi": null,
+          "p": 0.0
+        },
+        {
+          "term": "exp: 2-5 years",
+          "coef": 0.447,
+          "level_k": null,
+          "pct": 56.3,
+          "pct_lo": 21.4,
+          "pct_hi": 101.4,
+          "p": 0.001
+        },
+        {
+          "term": "exp: 5+ years",
+          "coef": 0.73,
+          "level_k": null,
+          "pct": 107.5,
+          "pct_lo": 57.5,
+          "pct_hi": 173.3,
+          "p": 0.0
+        },
+        {
+          "term": "exp: Open (no limit)",
+          "coef": 0.619,
+          "level_k": null,
+          "pct": 85.8,
+          "pct_lo": 19.4,
+          "pct_hi": 189.1,
+          "p": 0.007
+        },
+        {
+          "term": "fam: Business / Management Analyst",
+          "coef": 0.201,
+          "level_k": null,
+          "pct": 22.2,
+          "pct_lo": -2.0,
+          "pct_hi": 52.5,
+          "p": 0.075
+        },
+        {
+          "term": "fam: BI / Reporting Analyst",
+          "coef": -0.19,
+          "level_k": null,
+          "pct": -17.3,
+          "pct_lo": -33.7,
+          "pct_hi": 3.1,
+          "p": 0.091
+        },
+        {
+          "term": "fam: Operations / Supply Chain Analyst",
+          "coef": 0.065,
+          "level_k": null,
+          "pct": 6.7,
+          "pct_lo": -14.4,
+          "pct_hi": 33.1,
+          "p": 0.56
+        },
+        {
+          "term": "city: 上海",
+          "coef": -0.107,
+          "level_k": null,
+          "pct": -10.1,
+          "pct_lo": -28.8,
+          "pct_hi": 13.4,
+          "p": 0.364
+        },
+        {
+          "term": "city: 深圳",
+          "coef": -0.024,
+          "level_k": null,
+          "pct": -2.3,
+          "pct_lo": -23.3,
+          "pct_hi": 24.4,
+          "p": 0.846
+        },
+        {
+          "term": "city: 广州",
+          "coef": -0.254,
+          "level_k": null,
+          "pct": -22.4,
+          "pct_lo": -40.7,
+          "pct_hi": 1.6,
+          "p": 0.065
+        },
+        {
+          "term": "city: 杭州",
+          "coef": -0.028,
+          "level_k": null,
+          "pct": -2.8,
+          "pct_lo": -25.4,
+          "pct_hi": 26.7,
+          "p": 0.833
+        }
+      ],
+      "sd_resid": 0.385
+    },
+    {
+      "label": "M3 BOSS subsample + AI indicator",
+      "n": 100,
+      "r2": 0.462,
+      "adj_r2": 0.395,
+      "terms": [
+        {
+          "term": "const",
+          "coef": 2.604,
+          "level_k": 13.5,
+          "pct": null,
+          "pct_lo": null,
+          "pct_hi": null,
+          "p": 0.0
+        },
+        {
+          "term": "exp: 2-5 years",
+          "coef": 0.473,
+          "level_k": null,
+          "pct": 60.5,
+          "pct_lo": 25.9,
+          "pct_hi": 104.6,
+          "p": 0.0
+        },
+        {
+          "term": "exp: 5+ years",
+          "coef": 0.741,
+          "level_k": null,
+          "pct": 109.8,
+          "pct_lo": 60.7,
+          "pct_hi": 174.0,
+          "p": 0.0
+        },
+        {
+          "term": "exp: Open (no limit)",
+          "coef": 0.601,
+          "level_k": null,
+          "pct": 82.5,
+          "pct_lo": 22.0,
+          "pct_hi": 172.9,
+          "p": 0.004
+        },
+        {
+          "term": "fam: Business / Management Analyst",
+          "coef": 0.233,
+          "level_k": null,
+          "pct": 26.2,
+          "pct_lo": 1.8,
+          "pct_hi": 56.6,
+          "p": 0.034
+        },
+        {
+          "term": "fam: BI / Reporting Analyst",
+          "coef": -0.155,
+          "level_k": null,
+          "pct": -14.4,
+          "pct_lo": -31.2,
+          "pct_hi": 6.5,
+          "p": 0.162
+        },
+        {
+          "term": "fam: Operations / Supply Chain Analyst",
+          "coef": 0.106,
+          "level_k": null,
+          "pct": 11.2,
+          "pct_lo": -11.2,
+          "pct_hi": 39.2,
+          "p": 0.35
+        },
+        {
+          "term": "city: 上海",
+          "coef": -0.048,
+          "level_k": null,
+          "pct": -4.7,
+          "pct_lo": -25.0,
+          "pct_hi": 21.2,
+          "p": 0.694
+        },
+        {
+          "term": "city: 深圳",
+          "coef": -0.022,
+          "level_k": null,
+          "pct": -2.1,
+          "pct_lo": -22.6,
+          "pct_hi": 23.8,
+          "p": 0.855
+        },
+        {
+          "term": "city: 广州",
+          "coef": -0.208,
+          "level_k": null,
+          "pct": -18.7,
+          "pct_lo": -37.8,
+          "pct_hi": 6.2,
+          "p": 0.127
+        },
+        {
+          "term": "city: 杭州",
+          "coef": -0.005,
+          "level_k": null,
+          "pct": -0.5,
+          "pct_lo": -22.6,
+          "pct_hi": 27.9,
+          "p": 0.967
+        },
+        {
+          "term": "AI mentioned in excerpt",
+          "coef": 0.369,
+          "level_k": null,
+          "pct": 44.7,
+          "pct_lo": 19.0,
+          "pct_hi": 75.9,
+          "p": 0.0
+        }
+      ],
+      "sd_resid": 0.37
+    }
+  ],
+  "oaxaca": [
+    {
+      "label": "Business vs BI",
+      "a": "Business / Management",
+      "b": "BI / Reporting",
+      "n_a": 25,
+      "n_b": 19,
+      "median_a": 30.0,
+      "median_b": 15.0,
+      "gap_pct": 58.3,
+      "explained_pct": 7.1,
+      "composition_share": 0.149,
+      "unexplained_pct": 47.8,
+      "contributions_pct": {
+        "exp": 4.3,
+        "city": 2.7
+      }
+    },
+    {
+      "label": "Operations vs BI",
+      "a": "Operations / Supply Chain",
+      "b": "BI / Reporting",
+      "n_a": 20,
+      "n_b": 19,
+      "median_a": 27.5,
+      "median_b": 15.0,
+      "gap_pct": 41.8,
+      "explained_pct": 9.8,
+      "composition_share": 0.269,
+      "unexplained_pct": 29.1,
+      "contributions_pct": {
+        "exp": 9.1,
+        "city": 0.7
+      }
+    },
+    {
+      "label": "AI-positive vs AI-absent",
+      "a": "AI mentioned",
+      "b": "AI absent",
+      "n_a": 10,
+      "n_b": 90,
+      "median_a": 33.7,
+      "median_b": 22.5,
+      "gap_pct": 40.4,
+      "explained_pct": 0.0,
+      "composition_share": 0.001,
+      "unexplained_pct": 40.4,
+      "contributions_pct": {
+        "exp": -4.1,
+        "city": 4.3
+      }
+    }
+  ],
+  "experience_ladder": {
+    "1-3 years": {
+      "n": 26,
+      "median": 16.0,
+      "q1": 10.8,
+      "q3": 22.5,
+      "vs_ref_pct": 0.0
+    },
+    "2-5 years": {
+      "n": 63,
+      "median": 20.0,
+      "q1": 15.8,
+      "q3": 27.5,
+      "vs_ref_pct": 25.0
+    },
+    "5+ years": {
+      "n": 50,
+      "median": 30.0,
+      "q1": 25.0,
+      "q3": 39.4,
+      "vs_ref_pct": 87.5
+    },
+    "Open (no limit)": {
+      "n": 9,
+      "median": 32.5,
+      "q1": 20.0,
+      "q3": 37.5,
+      "vs_ref_pct": 103.1
+    }
+  },
+  "tests": {
+    "5+ vs 1-3": {
+      "pct": 96.6,
+      "p": 0.0,
+      "n_a": 50,
+      "n_b": 26
+    },
+    "business vs BI": {
+      "pct": 48.8,
+      "p": 0.0014
+    },
+    "liepin vs BOSS": {
+      "pct": 2.7,
+      "p": 0.735
+    }
+  },
+  "decision": {
+    "family_plan": {
+      "Data Analyst": 16.2,
+      "Business / Management Analyst": 19.3,
+      "BI / Reporting Analyst": 13.8,
+      "Operations / Supply Chain Analyst": 17.3
+    },
+    "cells": [
+      {
+        "family": "Data Analyst",
+        "city": "北京",
+        "n_observed": 21,
+        "median_observed": 22.5,
+        "predicted_k": 16.1,
+        "pred_lo": 12.4,
+        "pred_hi": 20.8,
+        "supported": true
+      },
+      {
+        "family": "Data Analyst",
+        "city": "上海",
+        "n_observed": 12,
+        "median_observed": 23.2,
+        "predicted_k": 15.8,
+        "pred_lo": 12.2,
+        "pred_hi": 20.3,
+        "supported": true
+      },
+      {
+        "family": "Data Analyst",
+        "city": "深圳",
+        "n_observed": 10,
+        "median_observed": 25.0,
+        "predicted_k": 16.3,
+        "pred_lo": 12.5,
+        "pred_hi": 21.3,
+        "supported": true
+      },
+      {
+        "family": "Data Analyst",
+        "city": "广州",
+        "n_observed": 8,
+        "median_observed": 21.2,
+        "predicted_k": 12.6,
+        "pred_lo": 9.9,
+        "pred_hi": 16.1,
+        "supported": true
+      },
+      {
+        "family": "Data Analyst",
+        "city": "杭州",
+        "n_observed": 8,
+        "median_observed": 21.2,
+        "predicted_k": 16.5,
+        "pred_lo": 12.7,
+        "pred_hi": 21.4,
+        "supported": true
+      },
+      {
+        "family": "Business / Management Analyst",
+        "city": "北京",
+        "n_observed": 7,
+        "median_observed": 25.0,
+        "predicted_k": 19.2,
+        "pred_lo": 14.6,
+        "pred_hi": 25.1,
+        "supported": true
+      },
+      {
+        "family": "Business / Management Analyst",
+        "city": "上海",
+        "n_observed": 5,
+        "median_observed": 31.5,
+        "predicted_k": 18.8,
+        "pred_lo": 14.7,
+        "pred_hi": 24.1,
+        "supported": true
+      },
+      {
+        "family": "Business / Management Analyst",
+        "city": "深圳",
+        "n_observed": 10,
+        "median_observed": 28.8,
+        "predicted_k": 19.5,
+        "pred_lo": 15.2,
+        "pred_hi": 25.0,
+        "supported": true
+      },
+      {
+        "family": "Business / Management Analyst",
+        "city": "广州",
+        "n_observed": 3,
+        "median_observed": 22.5,
+        "predicted_k": 15.1,
+        "pred_lo": 11.4,
+        "pred_hi": 19.9,
+        "supported": false
+      },
+      {
+        "family": "Business / Management Analyst",
+        "city": "杭州",
+        "n_observed": 5,
+        "median_observed": 30.0,
+        "predicted_k": 19.7,
+        "pred_lo": 15.1,
+        "pred_hi": 25.6,
+        "supported": true
+      },
+      {
+        "family": "BI / Reporting Analyst",
+        "city": "北京",
+        "n_observed": 6,
+        "median_observed": 30.8,
+        "predicted_k": 13.7,
+        "pred_lo": 10.2,
+        "pred_hi": 18.4,
+        "supported": true
+      },
+      {
+        "family": "BI / Reporting Analyst",
+        "city": "上海",
+        "n_observed": 8,
+        "median_observed": 15.5,
+        "predicted_k": 13.5,
+        "pred_lo": 10.5,
+        "pred_hi": 17.3,
+        "supported": true
+      },
+      {
+        "family": "BI / Reporting Analyst",
+        "city": "深圳",
+        "n_observed": 3,
+        "median_observed": 16.5,
+        "predicted_k": 13.9,
+        "pred_lo": 10.4,
+        "pred_hi": 18.6,
+        "supported": false
+      },
+      {
+        "family": "BI / Reporting Analyst",
+        "city": "广州",
+        "n_observed": 5,
+        "median_observed": 12.5,
+        "predicted_k": 10.8,
+        "pred_lo": 8.4,
+        "pred_hi": 13.8,
+        "supported": true
+      },
+      {
+        "family": "BI / Reporting Analyst",
+        "city": "杭州",
+        "n_observed": 4,
+        "median_observed": 15.2,
+        "predicted_k": 14.1,
+        "pred_lo": 10.8,
+        "pred_hi": 18.3,
+        "supported": false
+      },
+      {
+        "family": "Operations / Supply Chain Analyst",
+        "city": "北京",
+        "n_observed": 5,
+        "median_observed": 32.5,
+        "predicted_k": 17.2,
+        "pred_lo": 12.8,
+        "pred_hi": 23.0,
+        "supported": true
+      },
+      {
+        "family": "Operations / Supply Chain Analyst",
+        "city": "上海",
+        "n_observed": 9,
+        "median_observed": 24.0,
+        "predicted_k": 16.9,
+        "pred_lo": 12.9,
+        "pred_hi": 22.0,
+        "supported": true
+      },
+      {
+        "family": "Operations / Supply Chain Analyst",
+        "city": "深圳",
+        "n_observed": 7,
+        "median_observed": 20.5,
+        "predicted_k": 17.4,
+        "pred_lo": 13.1,
+        "pred_hi": 23.1,
+        "supported": true
+      },
+      {
+        "family": "Operations / Supply Chain Analyst",
+        "city": "广州",
+        "n_observed": 7,
+        "median_observed": 20.0,
+        "predicted_k": 13.5,
+        "pred_lo": 10.3,
+        "pred_hi": 17.6,
+        "supported": true
+      },
+      {
+        "family": "Operations / Supply Chain Analyst",
+        "city": "杭州",
+        "n_observed": 5,
+        "median_observed": 35.0,
+        "predicted_k": 17.6,
+        "pred_lo": 13.2,
+        "pred_hi": 23.6,
+        "supported": true
+      }
+    ],
+    "n_supported": 17,
+    "best": {
+      "family": "Business / Management Analyst",
+      "city": "杭州",
+      "n_observed": 5,
+      "median_observed": 30.0,
+      "predicted_k": 19.7,
+      "pred_lo": 15.1,
+      "pred_hi": 25.6,
+      "supported": true
+    },
+    "status_quo": {
+      "family": "Data Analyst",
+      "city": "北京",
+      "n_observed": 21,
+      "median_observed": 22.5,
+      "predicted_k": 16.1,
+      "pred_lo": 12.4,
+      "pred_hi": 20.8,
+      "supported": true
+    },
+    "uplift_vs_status_quo_pct": 22.4,
+    "gap_best_vs_worst_pct": 82.4,
+    "worst": {
+      "family": "BI / Reporting Analyst",
+      "city": "广州",
+      "predicted_k": 10.8
+    }
+  }
+}

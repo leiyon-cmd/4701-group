@@ -1,0 +1,15 @@
+﻿MGS 4701 — CODEBOOK | 人工编码手册,
+Use this codebook for the 150-record hand-coded Gold Set. Read the full job description before assigning labels.,
+Variable,Exclude / Decision Rule
+BA_Related,"Do not classify from title or search keyword alone. Exclude roles mainly focused on software development, infrastructure/data engineering, IT support, routine data entry, sales, or accounting unless analytical decision-support work is a core duty."
+Job_Family,"Assign only one primary family. If two families overlap, choose the one most directly connected to the stated business function. If the role is not BA-related, choose Not BA-Related. Do not use the company industry as the job family."
+Python,Do not count a tool merely because the employer uses it internally or mentions it in company background. Do not infer Python from generic programming.
+SQL,Do not count generic database knowledge or database administration unless SQL/query use is stated or clearly required.
+Excel,"Do not count generic Office software, spreadsheets, or a generic pivot table without an Excel reference."
+PowerBI,Do not count generic dashboarding or other BI tools as Power BI.
+Tableau,Do not count generic visualization or other BI tools as Tableau.
+Statistics,"Do not count generic data analysis, reporting, forecasting, or numerical ability alone unless a statistical method is stated."
+MachineLearning,"Do not count generic algorithms, automation, predictive analysis, or the word AI alone as MachineLearning unless ML methods are clear."
+Communication,"Do not count 'team player' or generic teamwork alone unless communication, coordination, or stakeholder interaction is stated."
+GenerativeAI_LLM,"Do not count generic AI, machine learning, or an employer's AI product as GenerativeAI_LLM unless a generative/LLM capability is stated."
+AI_Related_Requirement,"Do not count the company merely being an AI company, selling an AI product, or mentioning AI only in company background. Candidate-facing duties/qualifications must make the requirement clear."

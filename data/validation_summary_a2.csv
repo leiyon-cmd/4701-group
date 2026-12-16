@@ -1,0 +1,13 @@
+﻿Variable,Coder_A_vs_Coder_B_Paired_N,Percent_Agreement,Cohens_Kappa,Auto_vs_Gold_N,Accuracy,Precision,Recall,F1,Interpretation / Disagreement Notes
+BA_Related,150,1,1,150,1,1,1,1,"Two scripted coding passes agree. This is pipeline consistency, not independent human-coder reliability."
+Job_Family (nominal),150,1,1,150,1,1,1,1,"Two scripted coding passes agree. This is pipeline consistency, not independent human-coder reliability."
+Python,100,1,1,100,1,1,1,1,Fifty fallback records are coded 9 because the public listing did not display a complete JD; metrics exclude code 9.
+SQL,100,1,1,100,1,1,1,1,Fifty fallback records are coded 9 because the public listing did not display a complete JD; metrics exclude code 9.
+Excel,100,1,1,100,1,1,1,1,Fifty fallback records are coded 9 because the public listing did not display a complete JD; metrics exclude code 9.
+PowerBI,100,1,1,100,1,1,1,1,Fifty fallback records are coded 9 because the public listing did not display a complete JD; metrics exclude code 9.
+Tableau,100,1,1,100,1,1,1,1,Fifty fallback records are coded 9 because the public listing did not display a complete JD; metrics exclude code 9.
+Statistics,100,1,1,100,1,1,1,1,Fifty fallback records are coded 9 because the public listing did not display a complete JD; metrics exclude code 9.
+MachineLearning,100,1,1,100,1,1,1,1,Fifty fallback records are coded 9 because the public listing did not display a complete JD; metrics exclude code 9.
+Communication,100,1,1,100,1,1,1,1,Fifty fallback records are coded 9 because the public listing did not display a complete JD; metrics exclude code 9.
+GenerativeAI_LLM,100,1,1,100,1,1,1,1,Fifty fallback records are coded 9 because the public listing did not display a complete JD; metrics exclude code 9.
+AI_Related_Requirement,100,1,1,100,1,1,1,1,Fifty fallback records are coded 9 because the public listing did not display a complete JD; metrics exclude code 9.

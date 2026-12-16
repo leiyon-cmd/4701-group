@@ -1,0 +1,17 @@
+# Core analysis (scripts 01-05, notebooks 01-05)
+numpy>=1.26
+pandas>=2.1
+matplotlib>=3.8
+openpyxl>=3.1
+
+# Notebook execution
+jupyterlab>=4.0
+nbconvert>=7.10
+
+# Document and deck builds (outside the repository, build/ folder)
+python-docx>=1.1
+python-pptx>=0.6.23
+PyMuPDF>=1.24
+
+# Optional: PDF export on Windows via WPS/Word automation
+# pywin32>=306

@@ -1,0 +1,41 @@
+﻿Sample_No,Job_ID,Job_Title,Job_Description,Coder_C_Python,Coder_C_SQL,Coder_C_Excel,Coder_C_PowerBI,Coder_C_Tableau,Coder_C_Statistics,Coder_C_MachineLearning,Coder_C_Communication,Coder_C_GenerativeAI_LLM,Coder_C_AI_Related_Requirement,Coder_C_Job_Family,Coding_Note
+1,JOB001,数据分析师（能源行业）,公开JD摘要：以统计分析和机器学习研究电力业务，提供改进策略。,0,0,0,0,0,1,1,0,0,1,Data Analyst,统计分析 + 机器学习 both explicit
+2,JOB005,数据分析师,公开JD摘要：研究高价值用户差异，为运营及产品策略提供依据。,0,0,0,0,0,0,0,0,0,0,Data Analyst,
+3,JOB006,高级数据分析师-ai产品-阿里淘天,公开JD摘要：分析电商AI产品，建立业务指标并提供策略支持。,0,0,0,0,0,0,0,0,0,1,Data Analyst,"AI product as domain, no tool named"
+4,JOB007,数据分析专家,公开JD摘要：用SQL、Python及R处理多来源数据并检查质量。,1,1,0,0,0,0,0,0,0,0,Data Analyst,"SQL, Python, R named"
+5,JOB009,数据分析师,公开JD摘要：响应取数需求，维护报表和看板并用Python处理重复操作。,1,0,0,0,0,0,0,0,0,0,Data Analyst,Python named; 看板 is not PowerBI
+6,JOB011,数据分析师,公开JD摘要：制定埋点与分析规范，通过A/B测试评估产品。,0,0,0,0,0,1,0,0,0,0,Data Analyst,A/B testing -> statistics
+7,JOB013,数据分析师,公开JD摘要：建立呼叫中心报表与监控机制，跟进销售目标进度。,0,0,0,0,0,0,0,0,0,0,Data Analyst,
+8,JOB014,数据分析师,公开JD摘要：诊断服务瓶颈，探索情感分析和意图识别等技术应用。,0,0,0,0,0,0,1,0,0,1,Data Analyst,"情感分析/意图识别 -> ML; coder marks ML, auto does not"
+9,JOB015,高级大数据分析师,公开JD摘要：构建企业分析模型，处理大规模数据以支持业务决策。,0,0,0,0,0,0,0,0,0,0,Data Analyst,"分析模型 ambiguous, not coded as ML"
+10,JOB023,数据分析师（杭州）,公开JD摘要：使用Python与SQL处理数据流程，开展统计分析。,1,1,0,0,0,1,0,0,0,0,Data Analyst,
+11,JOB024,数据策略分析师(J10318),公开JD摘要：结合电商平台数据开展品类及用户研究，提出货品建议。,0,0,0,0,0,0,0,0,0,0,Data Analyst,
+12,JOB025,数据分析师,公开JD摘要：维护核心分析模型，探查业务数据并解释分析结果。,0,0,0,0,0,0,0,0,0,0,Data Analyst,解释结果 is not communication evidence
+13,JOB026,数据分析师,公开JD摘要：要求具备天猫数据平台经验，理解品牌电商与消费者运营。,0,0,0,0,0,0,0,0,0,0,Data Analyst,天猫平台 is not a listed tool
+14,JOB031,数据分析师,公开JD摘要：整理和分析业务数据，辅助建立决策分析模型。,0,0,0,0,0,0,0,0,0,0,Data Analyst,"决策分析模型 = business model, not ML"
+15,JOB032,数据分析师,公开JD摘要：响应业务分析需求，研究专题并提出运营改进建议。,0,0,0,0,0,0,0,0,0,0,Data Analyst,
+16,JOB033,数据分析师,公开JD摘要：分析游戏用户及收入数据，通过A/B测试评估改动。,0,0,0,0,0,1,0,0,0,0,Data Analyst,A/B testing -> statistics
+17,JOB035,数据分析师,公开JD摘要：跟踪功能及策略变化后的指标，完善业务监控。,0,0,0,0,0,0,0,0,0,0,Data Analyst,
+18,JOB037,数据分析师-用户增长,公开JD摘要：分析广告投放效率，拆解ROI变化并提出优化建议。,0,0,0,0,0,0,0,0,0,0,Data Analyst,
+19,JOB039,高级数据分析师（市场方向）,公开JD摘要：建立消费及渠道数据库，规范市场数据采集和维护。,0,0,0,0,0,0,0,0,0,0,Data Analyst,"数据库 build, no SQL token"
+20,JOB042,商业数据分析师,公开JD摘要：分析经营指标和业务痛点，形成业务改善方案。,0,0,0,0,0,0,0,0,0,0,Business / Management Analyst,
+21,JOB043,商业数据分析专家,公开JD摘要：研究经营问题并提供数据支持，参与市场测试。,0,0,0,0,0,0,0,0,0,0,Business / Management Analyst,
+22,JOB045,阿里国际-商业数据分析专家-金融方向,公开JD摘要：构建经营监控框架，识别业务问题并开展数据挖掘。,0,0,0,0,0,0,1,0,0,1,Business / Management Analyst,数据挖掘 -> ML + AI; auto codes neither
+23,JOB048,高级商业分析师(J10284),公开JD摘要：分析品牌用户和营销表现，提出店铺运营建议。,0,0,0,0,0,0,0,0,0,0,Business / Management Analyst,
+24,JOB049,钱塘征信-商业分析专家-杭州,公开JD摘要：研究产品入口转化链路，提炼用户画像与效果改进方向。,0,0,0,0,0,0,0,0,0,0,Business / Management Analyst,
+25,JOB050,商业分析经理,公开JD摘要：分析演出与海外业务，识别问题并推动业务改善。,0,0,0,0,0,0,0,0,0,0,Business / Management Analyst,
+26,JOB051,商业分析师,公开JD摘要：用大模型挖掘客群，建设自然语言查询与经营归因能力。,0,0,0,0,0,0,1,0,1,1,Business / Management Analyst,大模型 -> GenAI + ML + AI
+27,JOB058,商业数据分析专家,公开JD摘要：从业务数据发现产品及营销机会，形成可执行策略。,0,0,0,0,0,0,0,0,0,0,Business / Management Analyst,
+28,JOB064,BI数据分析师,公开JD摘要：监控店铺流量、转化和利润，解释指标变化。,0,0,0,0,0,0,0,0,0,0,BI / Reporting Analyst,
+29,JOB065,数据分析师/BI工程师/数据运营,公开JD摘要：整合海外仓物流数据，维护数据仓库和标准化报表。,0,0,0,0,0,0,0,0,0,0,BI / Reporting Analyst,"数据仓库 build, no SQL token"
+30,JOB067,BI需求分析师/产品经理,公开JD摘要：规划BI产品及发展路线，分析数据仓库和业务需求。,0,0,0,0,0,0,0,0,0,0,BI / Reporting Analyst,
+31,JOB069,商业智能分析师,公开JD摘要：要求具有商业智能项目经验，掌握建模并了解风险评估。,0,0,0,0,0,0,0,0,0,0,BI / Reporting Analyst,建模 ambiguous (BI data modelling)
+32,JOB070,商业智能分析师/财务分析师,公开JD摘要：对接业务报表需求，核对结果并跟进数据问题。,0,0,0,0,0,0,0,0,0,0,BI / Reporting Analyst,
+33,JOB073,数据分析师(BI分析师),公开JD摘要：支持消费金融团队的数据需求，建设埋点、数据集市及看板。,0,0,0,0,0,0,0,0,0,0,BI / Reporting Analyst,"埋点/数据集市/看板, no tool named"
+34,JOB077,数据分析BI-物流方向(LOG),公开JD摘要：建设物流业务数据模型，进行数据支持与风险监控。,0,0,0,0,0,0,0,0,0,0,BI / Reporting Analyst,
+35,JOB078,数据分析师 BI（XBK）,公开JD摘要：用SQL整合业务数据，持续跟踪GMV与客单价。,0,1,0,0,0,0,0,0,0,0,BI / Reporting Analyst,SQL named
+36,JOB081,经营分析专家,公开JD摘要：为经营计划提供建议，跟踪门店、IP收入及供应链成本。,0,0,0,0,0,0,0,0,0,0,Operations / Supply Chain Analyst,
+37,JOB085,经营分析总监（新能源行业）,公开JD摘要：支持经营规划，监测各业务单位的绩效与目标执行。,0,0,0,0,0,0,0,0,0,0,Operations / Supply Chain Analyst,
+38,JOB092,数据经营分析师,公开JD摘要：拆解经营指标并搭建BI看板，明确数据采集需求。,0,0,0,0,0,0,0,0,0,0,Operations / Supply Chain Analyst,BI 看板 is a dashboard ask
+39,JOB097,经营分析经理,公开JD摘要：维护海外信贷经营指标，跟踪资产质量和渠道表现。,0,0,0,0,0,0,0,0,0,0,Operations / Supply Chain Analyst,
+40,JOB100,经营管理数据分析,公开JD摘要：处理财经及绩效数据，分析经营指标并优化流程。,0,0,0,0,0,0,0,0,0,0,Operations / Supply Chain Analyst,
